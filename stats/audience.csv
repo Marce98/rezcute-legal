@@ -494,3 +494,103 @@ date,breakdown,value,followers
 2026-11-29,gender,F,359
 2026-11-29,gender,M,78
 2026-11-29,gender,U,188
+2026-11-30,country,DE,21
+2026-11-30,country,FI,3
+2026-11-30,country,BE,5
+2026-11-30,country,RU,7
+2026-11-30,country,PT,6
+2026-11-30,country,JO,7
+2026-11-30,country,TZ,4
+2026-11-30,country,JP,5
+2026-11-30,country,DK,5
+2026-11-30,country,HR,4
+2026-11-30,country,UA,5
+2026-11-30,country,FR,15
+2026-11-30,country,HU,4
+2026-11-30,country,BR,17
+2026-11-30,country,SE,11
+2026-11-30,country,MA,5
+2026-11-30,country,DZ,7
+2026-11-30,country,GB,19
+2026-11-30,country,CA,8
+2026-11-30,country,US,137
+2026-11-30,country,EG,9
+2026-11-30,country,IL,6
+2026-11-30,country,IN,8
+2026-11-30,country,SY,13
+2026-11-30,country,ZA,5
+2026-11-30,country,IQ,11
+2026-11-30,country,IR,50
+2026-11-30,country,MX,4
+2026-11-30,country,IT,13
+2026-11-30,country,GR,20
+2026-11-30,country,ES,9
+2026-11-30,country,AR,5
+2026-11-30,country,AT,4
+2026-11-30,country,TH,5
+2026-11-30,country,AU,12
+2026-11-30,country,LB,7
+2026-11-30,country,CZ,4
+2026-11-30,country,PH,9
+2026-11-30,country,AZ,4
+2026-11-30,country,NG,5
+2026-11-30,country,PK,4
+2026-11-30,country,PL,6
+2026-11-30,country,RO,12
+2026-11-30,country,TR,8
+2026-11-30,country,NL,13
+2026-11-30,city,"Philadelphia, Pennsylvania",2
+2026-11-30,city,"Sydney, New South Wales",2
+2026-11-30,city,"Perth, Western Australia",2
+2026-11-30,city,"Rio de Janeiro, Rio de Janeiro (state)",2
+2026-11-30,city,"Rotterdam, Zuid-Holland",4
+2026-11-30,city,"Zagreb, Zagreb",2
+2026-11-30,city,"El Jadida, Doukkala-Abda",2
+2026-11-30,city,"Sirjan, Kerman Province",11
+2026-11-30,city,"Düsseldorf, Nordrhein-Westfalen",2
+2026-11-30,city,"Lagos, Lagos State",3
+2026-11-30,city,"Prague, Prague",2
+2026-11-30,city,"Aleppo, Aleppo Governorate",2
+2026-11-30,city,"Ucklum, Västra Götaland County",2
+2026-11-30,city,"Sterling Heights, Michigan",2
+2026-11-30,city,"Chicago, Illinois",3
+2026-11-30,city,"Dar es Salaam, Dar es Salaam",3
+2026-11-30,city,"Makhachkala, Dagestan",2
+2026-11-30,city,"Melbourne, Victoria",2
+2026-11-30,city,"Baku, Baku",3
+2026-11-30,city,"Gombroon, Hormozgan Province",2
+2026-11-30,city,"Kasrouane, Mount Lebanon Governorate",2
+2026-11-30,city,"Los Angeles, California",4
+2026-11-30,city,"Ipswich, Queensland",2
+2026-11-30,city,"Lahore, Punjab",3
+2026-11-30,city,"Harare, Harare Province",2
+2026-11-30,city,"Jaramana, Rif Dimashq Governorate",2
+2026-11-30,city,"Muscat, Muscat Governorate",2
+2026-11-30,city,"Damascus, Damascus Governorate",4
+2026-11-30,city,"Amman, Amman Governorate",5
+2026-11-30,city,"Istanbul, Istanbul Province",3
+2026-11-30,city,"Toronto, Ontario",2
+2026-11-30,city,"Bangkok, Bangkok",2
+2026-11-30,city,"Alexandria, Alexandria Governorate",2
+2026-11-30,city,"Athens, Attica (region)",5
+2026-11-30,city,"Ardabil, Ardabil Province",5
+2026-11-30,city,"Baghdad, Baghdad Governorate",9
+2026-11-30,city,"Modi`in, Central District",2
+2026-11-30,city,"New York, New York",8
+2026-11-30,city,"Tehran, Tehran Province",21
+2026-11-30,city,"Cairo, Cairo Governorate",2
+2026-11-30,city,"Misurata, Misrata District",2
+2026-11-30,city,"Zalau, Sălaj County",2
+2026-11-30,city,"Lattakia, Latakia Governorate",2
+2026-11-30,city,"Zahlé, Beqaa Governorate",2
+2026-11-30,city,"Tirana, Tirana County",2
+2026-11-30,age,13-17,20
+2026-11-30,age,18-24,44
+2026-11-30,age,25-34,83
+2026-11-30,age,35-44,61
+2026-11-30,age,45-54,65
+2026-11-30,age,55-64,107
+2026-11-30,age,65+,245
+2026-11-30,gender,F,359
+2026-11-30,gender,M,78
+2026-11-30,gender,U,188
