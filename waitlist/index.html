@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezcute Waitlist</title>
+<!-- t7. Posts to the Google Form "Rezcute Waitlist" (rezcutetv@gmail.com), which writes the sheet "Rezcute Waitlist (signups)". -->
+<style>
+:root{--bg:#fff7f6;--card:#fff;--ink:#2a1a1f;--muted:#7a6268;--accent:#d9385e;--line:#f0d9dd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1214;--card:#241a1d;--ink:#f6e9ec;--muted:#b9a2a8;--accent:#ff6b8b;--line:#3a2a2f}}
+:root[data-theme="dark"]{--bg:#1a1214;--card:#241a1d;--ink:#f6e9ec;--muted:#b9a2a8;--accent:#ff6b8b;--line:#3a2a2f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,sans-serif}
+main{max-width:520px;margin:0 auto;padding:48px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 22px}
+h1{font-size:1.6em;line-height:1.2;margin:0 0 12px}
+p{margin:0 0 16px;color:var(--muted)}
+label{display:block;font-weight:600;margin:18px 0 6px}
+input,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:600 1em system-ui;cursor:pointer}
+.small{font-size:.85em;margin-top:14px}
+#done{display:none}
+</style></head>
+<body><main><div class="card">
+<div id="form-wrap">
+<h1>Tiny AI love stories. Want to make your own?</h1>
+<p>We're thinking about a course on making short AI love stories like the ones on @rezcute.tv. Nothing is set yet. Leave your email and you'll hear first if it happens.</p>
+<form id="f">
+<label for="email">Email</label>
+<input id="email" name="entry.2070892085" type="email" required autocomplete="email" placeholder="you@email.com">
+<label for="want">What would you most want to learn?</label>
+<textarea id="want" name="entry.155271836" placeholder="e.g. making the characters look the same in every scene"></textarea>
+<button type="submit">Join the list 💌</button>
+<p class="small">We'll only use your email to tell you whether the course happens. No spam.</p>
+</form>
+</div>
+<div id="done"><h1>You're on the list 💌</h1><p>Thanks. You'll hear from us first if the course happens.</p></div>
+</div></main>
+<script>
+const FORM_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLScbVTeeoZorWi0aQxTQgjxzuiMfAbO8JC7PT6nIjg15d9TLLg/formResponse"; // email=entry.2070892085 want=entry.155271836 source=entry.628828036
+document.getElementById("f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const data = new FormData(e.target);
+  data.append("entry.628828036", new URLSearchParams(location.search).get("src") || "direct");
+  if (FORM_ENDPOINT) { try { await fetch(FORM_ENDPOINT, {method: "POST", body: data, mode: "no-cors"}); } catch (_) {} }
+  document.getElementById("form-wrap").style.display = "none";
+  document.getElementById("done").style.display = "block";
+});
+</script>
+</body></html>
