@@ -3694,3 +3694,103 @@ date,breakdown,value,followers
 2026-12-31,gender,F,2859
 2026-12-31,gender,M,838
 2026-12-31,gender,U,1091
+2027-01-01,country,RS,79
+2027-01-01,country,DE,156
+2027-01-01,country,BE,38
+2027-01-01,country,RU,60
+2027-01-01,country,PT,31
+2027-01-01,country,JP,23
+2027-01-01,country,UA,22
+2027-01-01,country,FR,90
+2027-01-01,country,HU,22
+2027-01-01,country,BR,108
+2027-01-01,country,SE,49
+2027-01-01,country,MA,36
+2027-01-01,country,SI,25
+2027-01-01,country,DZ,42
+2027-01-01,country,GB,143
+2027-01-01,country,CA,131
+2027-01-01,country,US,1043
+2027-01-01,country,EG,77
+2027-01-01,country,IL,36
+2027-01-01,country,AE,30
+2027-01-01,country,UZ,24
+2027-01-01,country,IN,307
+2027-01-01,country,SY,91
+2027-01-01,country,ZA,49
+2027-01-01,country,IQ,86
+2027-01-01,country,IR,385
+2027-01-01,country,MX,60
+2027-01-01,country,IT,78
+2027-01-01,country,GR,87
+2027-01-01,country,MY,24
+2027-01-01,country,CO,29
+2027-01-01,country,ES,58
+2027-01-01,country,AR,33
+2027-01-01,country,CU,22
+2027-01-01,country,AT,29
+2027-01-01,country,AU,81
+2027-01-01,country,LB,40
+2027-01-01,country,CZ,27
+2027-01-01,country,PH,42
+2027-01-01,country,AZ,31
+2027-01-01,country,PK,35
+2027-01-01,country,PL,46
+2027-01-01,country,RO,78
+2027-01-01,country,NL,70
+2027-01-01,country,TR,96
+2027-01-01,city,"London, England",14
+2027-01-01,city,"Sydney, New South Wales",15
+2027-01-01,city,"Algiers, Algiers Province",10
+2027-01-01,city,"Casablanca, Grand Casablanca",11
+2027-01-01,city,"São Paulo, São Paulo (state)",16
+2027-01-01,city,"Saqqez, Kurdistan Province",76
+2027-01-01,city,"Rio de Janeiro, Rio de Janeiro (state)",14
+2027-01-01,city,"Berlin, Berlin",13
+2027-01-01,city,"Sirjan, Kerman Province",24
+2027-01-01,city,"Pune, Maharashtra",10
+2027-01-01,city,"Aleppo, Aleppo Governorate",17
+2027-01-01,city,"Moscow, Moscow",9
+2027-01-01,city,"Havana, Havana",10
+2027-01-01,city,"Bogotá, Distrito Especial",13
+2027-01-01,city,"Chicago, Illinois",14
+2027-01-01,city,"Baku, Baku",21
+2027-01-01,city,"Melbourne, Victoria",23
+2027-01-01,city,"Delhi, Delhi",31
+2027-01-01,city,"Los Angeles, California",18
+2027-01-01,city,"Wien, Vienna",10
+2027-01-01,city,"Lahore, Punjab",12
+2027-01-01,city,"Lima, Lima Region",9
+2027-01-01,city,"Amman, Amman Governorate",12
+2027-01-01,city,"Damascus, Damascus Governorate",15
+2027-01-01,city,"Belgrade, Central Serbia",21
+2027-01-01,city,"Istanbul, Istanbul Province",41
+2027-01-01,city,"Toronto, Ontario",13
+2027-01-01,city,"Ljubljana, Central Slovenia Statistical Region",9
+2027-01-01,city,"Ankara, Ankara Province",11
+2027-01-01,city,"Athens, Attica (region)",11
+2027-01-01,city,"Alexandria, Alexandria Governorate",13
+2027-01-01,city,"Mexico City, Distrito Federal",12
+2027-01-01,city,"Baghdad, Baghdad Governorate",35
+2027-01-01,city,"Ardabil, Ardabil Province",59
+2027-01-01,city,"Bucharest, Bucharest",15
+2027-01-01,city,"Cape Town, Western Cape",11
+2027-01-01,city,"New York, New York",40
+2027-01-01,city,"Tehran, Tehran Province",171
+2027-01-01,city,"Santiago, Santiago Metropolitan Region",11
+2027-01-01,city,"Dubai, Dubai",18
+2027-01-01,city,"Cairo, Cairo Governorate",31
+2027-01-01,city,"Mumbai, Maharashtra",16
+2027-01-01,city,"Bengaluru, Karnataka",11
+2027-01-01,city,"Sofia, Sofia City Province",9
+2027-01-01,city,"Lattakia, Latakia Governorate",15
+2027-01-01,age,13-17,118
+2027-01-01,age,18-24,356
+2027-01-01,age,25-34,881
+2027-01-01,age,35-44,742
+2027-01-01,age,45-54,673
+2027-01-01,age,55-64,718
+2027-01-01,age,65+,1300
+2027-01-01,gender,F,2859
+2027-01-01,gender,M,838
+2027-01-01,gender,U,1091
